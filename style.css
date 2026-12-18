@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+@font-face {
+    font-family:"f";
+    src: url("./fonts/Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf");
+}
+@font-face {
+    font-family:"b";
+    src: url("./fonts/BarlowSemiCondensed-Regular.ttf");
+}
